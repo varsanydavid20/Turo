@@ -1,0 +1,47 @@
+
+body {
+    background-image: url("hatter.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+}
+
+p {
+    text-align: justify;
+}
+
+#keret {
+    width: 70%;
+    padding: 20px;
+    margin: auto;
+    background-color: white;
+    box-sizing: border-box;
+    display: flow-root;
+}
+
+.ritka {
+    letter-spacing: 4px;
+}
+
+#kep {
+    margin: 30px;
+    float: right;
+    border: 3px solid black;
+    max-width: 40%;
+    height: auto;
+}
+
+ul {
+    font-weight: bold;
+    font-style: italic;
+    list-style-type: square;
+}
+
+input {
+    width: 40px;
+    color: forestgreen;
+    font-size: 18px;
+}
